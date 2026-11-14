@@ -10,7 +10,7 @@ import { SponsorInquiryForm } from "@/components/SponsorInquiryForm";
 
 const TITLE = "Partner with Run Takoma With Love #02 — GRYT Club";
 const DESC =
-  "Run #01 drew 248 signups and 98 finishers in Takoma Park. See the room, the photos, and the partner packages for Run #02 this December.";
+  "Run #01 drew 248 signups and 98 finishers in Takoma Park. See the room, the photos, and the partner packages for Run #02 Spring 2027.";
 
 export const Route = createFileRoute("/partners")({
   head: () => ({
@@ -84,12 +84,12 @@ function PartnersPage() {
       </header>
 
       <section className="mx-auto max-w-6xl px-6 pt-8 pb-16">
-        <p className="eyebrow text-terracotta">Partners · Run #02 · Early December 2026</p>
+        <p className="eyebrow text-terracotta">Partners · Run #02 · Spring 2027</p>
         <h1 className="display-tight mt-4 text-6xl sm:text-8xl">
           Put your brand <span className="brush-script normal-case text-terracotta">in the room</span>
         </h1>
         <p className="mt-6 max-w-2xl text-lg text-ink-soft">
-          A free community 5K in Takoma Park. Real people, a real Sunday morning, and a hang that lasts long after the finish.
+          A free community 5K targeting Spring 2027 in Takoma Park. Dates and route are tentative pending Montgomery Parks permits. Real people. A hang after the finish.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <a href="#tiers" className="brush-btn bg-terracotta px-8 py-4 text-center display-tight text-lg tracking-[0.1em] text-[color:var(--color-terracotta-ink)]">See packages</a>
@@ -165,7 +165,7 @@ function PartnersPage() {
             </div>
           ))}
         </div>
-        <p className="mt-6 text-sm text-ink-soft">Custom and in-kind packages welcome. Final terms confirmed in writing.</p>
+        <p className="mt-6 text-sm text-ink-soft">Partner packages for Spring 2027. Custom and in-kind packages welcome. Dates and route pending Montgomery Parks permits. Final terms confirmed in writing.</p>
       </section>
 
       <section className="border-t-2 border-ink">

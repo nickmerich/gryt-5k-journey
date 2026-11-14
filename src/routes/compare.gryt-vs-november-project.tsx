@@ -60,7 +60,7 @@ function Page() {
       ]}
       eyebrow="Compare · Free community fitness"
       title="GRYT vs November Project"
-      updated="October 2026"
+      updated="November 2026"
       intro={
         <p>
           <strong className="text-ink">Short answer:</strong> November Project is a free workout group that meets early
@@ -121,7 +121,7 @@ function Page() {
 
       <Section id="next" title="Come to the next one">
         <p>
-          Run #02 is coming back to Takoma Park in December 2026, with the date and route still being confirmed.{" "}
+          Run #02 targets Spring 2027 in Takoma Park, with dates and route tentative pending Montgomery Parks permits. Signup is a free interest list, not confirmed race registration.{" "}
           <In to="/5k-series">See the 5K Series</In>, or if you are an artist, <In to="/artists">bring a run to your city</In>.
         </p>
       </Section>

@@ -1,6 +1,7 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
 import { createFileRoute } from '@tanstack/react-router'
 import { z } from 'zod'
+import { run2WeekendSchema } from '@/lib/run2-schedule'
 import { sendAndLog } from '@/lib/email-templates/log-send.server'
 
 const TEMPLATE_NAME = 'run2-confirmation'
@@ -23,7 +24,7 @@ const schema = z.discriminatedUnion('kind', [
     kind: z.literal('runner'),
     ...base,
     pace: z.enum(['first-5k', 'casual', 'regular', 'fast']),
-    weekend: z.enum(['dec-1', 'dec-2', 'dec-3', 'any']),
+    weekend: run2WeekendSchema,
   }),
   z.object({
     kind: z.literal('brand'),

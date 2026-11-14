@@ -24,7 +24,7 @@ export const HOME_FAQ: QA[] = [
   },
   {
     q: "When is the next run?",
-    a: "Run #02 is planned for early December 2026 in Takoma Park, Maryland. The date and route are still being confirmed with the park. Join the free list and we will email you when it is locked.",
+    a: "Run #02 is planned for Spring 2027 in Takoma Park, Maryland. Dates and route are tentative pending Montgomery Parks permits. This is a free interest list, not confirmed race registration. Join the list and we will email you when it is locked.",
   },
   {
     q: "How is GRYT different from parkrun or November Project?",

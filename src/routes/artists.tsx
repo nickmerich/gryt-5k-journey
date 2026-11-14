@@ -142,7 +142,7 @@ function ArtistsPage() {
           <p className="mt-3 text-ink-soft">
             On August 2, 2026, fans and neighbors met at the covered shelter in Takoma-Piney Branch Local Park in Takoma
             Park, Maryland. They ran and walked a 5K through the neighborhood the album is about, with marshals at every turn,
-            then stayed for a picnic. Run #02 is planned for December 2026 in the same park.
+            then stayed for a picnic. Run #02 targets Spring 2027 in the same park, pending Montgomery Parks permits. Dates and route are tentative.
           </p>
           <Link to="/takoma" className="mt-5 inline-flex min-h-12 items-center border-2 border-ink px-5 display-tight text-lg text-forest hover:bg-ink hover:text-[color:var(--color-paper)]">
             See the run

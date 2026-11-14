@@ -1,6 +1,7 @@
 import React from 'react'
 import { Body, Container, Head, Heading, Hr, Html, Preview, Section, Text } from '@react-email/components'
 import type { TemplateEntry } from './registry'
+import { run2WeekendLabel } from '@/lib/run2-schedule'
 
 interface Props {
   name?: string
@@ -14,36 +15,29 @@ const PACES: Record<string, string> = {
   regular: 'Regular runner',
   fast: 'Chasing a time',
 }
-const WEEKENDS: Record<string, string> = {
-  'dec-1': 'Dec 5–6',
-  'dec-2': 'Dec 12–13',
-  'dec-3': 'Dec 19–20',
-  any: 'Any weekend works',
-}
-
 const Email = ({ name, pace, weekend }: Props) => {
   const first = (name || 'Runner').trim().split(' ')[0]
   return (
     <Html lang="en" dir="ltr">
       <Head />
-      <Preview>You're on the Run #02 list. Early December 2026, 11am EST start.</Preview>
+      <Preview>You're on the Run #02 list. Spring 2027, 11am EST start.</Preview>
       <Body style={main}>
         <Container style={container}>
           <Text style={eyebrow}>GRYT CLUB · RUN #02</Text>
           <Heading as="h1" style={h1}>YOU'RE IN, {first.toUpperCase()}.</Heading>
           <Text style={lead}>
-            You're on the Run #02 drop list. We're targeting early December 2026. First word on the
+            You're on the free Run #02 interest list. We're targeting Spring 2027, pending Montgomery Parks permits. This is not confirmed race registration. First word on the
             final date, route, and bibs lands here.
           </Text>
           <Section style={card}>
             <Text style={cardEyebrow}>YOUR PICKS</Text>
-            <Row label="Weekend" value={(weekend && WEEKENDS[weekend]) || 'Not set'} />
+            <Row label="Weekend" value={run2WeekendLabel(weekend)} />
             <Row label="Pace" value={(pace && PACES[pace]) || 'Not set'} />
-            <Row label="Target" value="Early December 2026" />
+            <Row label="Target" value="Spring 2027" />
             <Row label="Start time" value="11am EST" />
           </Section>
           <Text style={body}>
-            We'll lock the date based on what the crew votes for. Keep an eye on your inbox.
+            Your vote helps us plan. Dates and route remain tentative pending Montgomery Parks permits. Keep an eye on your inbox.
           </Text>
           <Hr style={hr} />
           <Text style={sign}>DO HARD THINGS TOGETHER</Text>
@@ -66,9 +60,9 @@ const Row = ({ label, value }: { label: string; value: string }) => (
 
 export const template = {
   component: Email,
-  subject: (d: Record<string, any>) => `You're on the Run #02 list${d?.name ? `, ${String(d.name).split(' ')[0]}` : ''}`,
+  subject: (d: Record<string, any>) => `Run #02 · Spring 2027: You're on the list${d?.name ? `, ${String(d.name).split(' ')[0]}` : ''}`,
   displayName: 'Run #02 signup confirmation',
-  previewData: { name: 'Nick Merich', pace: 'casual', weekend: 'dec-2' },
+  previewData: { name: 'Nick Merich', pace: 'casual', weekend: 'apr-17-2027' },
 } satisfies TemplateEntry
 
 const main = { backgroundColor: '#ffffff', fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif', color: '#1a1a1a' }

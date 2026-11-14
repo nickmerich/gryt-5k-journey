@@ -60,7 +60,7 @@ function Page() {
       ]}
       eyebrow="Compare · Free community 5Ks"
       title="GRYT vs parkrun"
-      updated="October 2026"
+      updated="November 2026"
       intro={
         <>
           <p>
@@ -79,7 +79,7 @@ function Page() {
           columns={["GRYT runs", "parkrun"]}
           rows={[
             ["What it is", "An artist-led community 5K and park hangout, built around an album and a real neighborhood.", <>A free, weekly 5K community event in parks and open spaces around the world (<Ext href="https://www.parkrun.com/">parkrun</Ext>).</>],
-            ["How often", "Occasional special events. Run #01 was August 2, 2026. Run #02 is targeting early December 2026.", <>Every Saturday morning (<Ext href="https://www.parkrun.com/about/join-us/">parkrun</Ext>).</>],
+            ["How often", "Occasional special events. Run #01 was August 2, 2026. Run #02 is targeting Spring 2027.", <>Every Saturday morning (<Ext href="https://www.parkrun.com/about/join-us/">parkrun</Ext>).</>],
             ["Cost", "Free for runners.", <>Free to take part (<Ext href="https://www.parkrun.com/about/join-us/">parkrun</Ext>).</>],
             ["Timing", "Not a race. No splits, no podiums.", <>Timed. Bring your barcode to get a result: "No barcode, no time, no exception" (<Ext href="https://support.parkrun.com/hc/en-us/articles/200566883-1-4-Barcodes">parkrun support</Ext>).</>],
             ["Walkers", "Every pace welcome, walkers included. Strollers and leashed dogs welcome at a walking pace.", <>Walk, jog, run or volunteer. A tail walker means nobody finishes last (<Ext href="https://www.parkrun.com/">parkrun</Ext>).</>],
@@ -126,8 +126,7 @@ function Page() {
 
       <Section id="next" title="Get on the list">
         <p>
-          Run #02 is coming back to Takoma Park in December 2026. The date and route are still being confirmed, so the
-          list is how you hear first. <In to="/5k-series">See the 5K Series</In> or <a href="/#run2" className="text-forest underline decoration-terracotta underline-offset-4">join the Run #02 list</a>.
+          Run #02 targets Spring 2027 in Takoma Park. Dates and route are tentative pending Montgomery Parks permits. Signup is a free interest list, not confirmed race registration. <In to="/5k-series">See the 5K Series</In> or <a href="/#run2" className="text-forest underline decoration-terracotta underline-offset-4">join the Run #02 list</a>.
         </p>
       </Section>
     </ContentShell>

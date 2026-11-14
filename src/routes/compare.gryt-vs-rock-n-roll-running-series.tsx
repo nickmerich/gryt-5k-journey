@@ -56,7 +56,7 @@ function Page() {
       ]}
       eyebrow="Compare · Music and running"
       title="GRYT vs Rock 'n' Roll Running Series"
-      updated="October 2026"
+      updated="November 2026"
       intro={
         <p>
           <strong className="text-ink">Short answer:</strong> the Rock 'n' Roll Running Series is a set of big, paid, timed
@@ -112,7 +112,7 @@ function Page() {
       <Section id="next" title="Bring it to your city">
         <p>
           If you make music about a real place, GRYT can build a run there. <In to="/artists">See how artist-led 5Ks work</In>,
-          or <In to="/5k-series">follow the 5K Series</In> for Run #02 in December 2026.
+          or <In to="/5k-series">follow the 5K Series</In> for Run #02 targeting Spring 2027. Dates and route are tentative pending Montgomery Parks permits. Signup is a free interest list, not confirmed race registration.
         </p>
       </Section>
     </ContentShell>

@@ -1,4 +1,5 @@
 import { AuditFooterLinks } from "@/components/AuditFooterLinks";
+import { RUN2_SCHEDULE } from "@/lib/run2-schedule";
 import { recapImageMeta } from "@/lib/site-meta";
 import { Run2Course } from "@/components/Run2Course";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -16,7 +17,7 @@ import { ResponsiveImg } from "@/components/ResponsiveImg";
 import { imageAtLeast } from "@/lib/responsive-image";
 
 const TITLE = "Artist-Led 5K Series: Run Takoma With Love · GRYT Club";
-const DESCRIPTION = "Explore the Run Takoma With Love 5K series: Run #01 photos and recap, Takoma route details, and the Run #02 December 2026 interest list.";
+const DESCRIPTION = "Explore the Run Takoma With Love 5K series: Run #01 photos and recap, Takoma route details, and the Run #02 Spring 2027 interest list.";
 
 const SERIES_FAQ: QA[] = [
   {
@@ -25,7 +26,7 @@ const SERIES_FAQ: QA[] = [
   },
   {
     q: "When is Run #02?",
-    a: "Run #02 is targeting early December 2026. The date is not confirmed yet. The weekends on the table are Dec 5 to 6, Dec 12 to 13 and Dec 19 to 20. Join the interest list and we will email you when it is set.",
+    a: "Run #02 is targeting Spring 2027. Dates and route are tentative pending Montgomery Parks permits. The weekends on the table are April 10 to 11, April 17 to 18 and April 24 to 25, 2027. Join the interest list and we will email you when it is set.",
   },
   {
     q: "Where is Run #02?",
@@ -71,8 +72,8 @@ const RUN2_EVENT = {
   "@context": "https://schema.org",
   "@type": "SportsEvent",
   name: "Run Takoma With Love 5K, Run #02 (date to be confirmed)",
-  description: "Run #02 of the GRYT 5K Series is targeting early December 2026 in Takoma Park, Maryland. Date to be confirmed. Draft route is 6 laps inside Takoma-Piney Branch Local Park, pending park approval. The current list is an interest list, not registration.",
-  startDate: "2026-12",
+  description: "Run #02 of the GRYT 5K Series is targeting Spring 2027 in Takoma Park, Maryland. Date to be confirmed. Draft route is 6 laps inside Takoma-Piney Branch Local Park, pending Montgomery Parks permits. The current list is a free interest list, not confirmed race registration.",
+  startDate: RUN2_SCHEDULE.schemaStartDate,
   eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
   sport: "Running",
   isAccessibleForFree: true,
@@ -145,14 +146,14 @@ function SeriesPage() {
         <div className="mt-4 grid gap-8 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
           <div>
             <h2 id="next-run-title" className="display-tight text-5xl text-forest sm:text-6xl">SAME HEART.<span className="mt-2 block brush-script text-terracotta">Next starting line.</span></h2>
-            <p className="mt-6 max-w-lg leading-relaxed text-ink-soft">Run #02 is targeting early December 2026. Choose the weekend that works for you and get first word when the date, route, and bibs are ready.</p>
-            <p className="mt-4 text-sm font-medium text-forest">This is the interest list, not a confirmed race registration.</p>
+            <p className="mt-6 max-w-lg leading-relaxed text-ink-soft">Run #02 is targeting Spring 2027. Choose the weekend that works for you and get first word when the date, route, and bibs are ready.</p>
+            <p className="mt-4 text-sm font-medium text-forest">Free interest list, not confirmed race registration. Dates and route are tentative pending Montgomery Parks permits.</p>
             <Button onClick={join} variant="link" className="mt-4 h-auto px-0 text-terracotta">Put me on the list <ArrowDown /></Button>
           </div>
           <dl className="divide-y-2 divide-ink border-y-2 border-ink">
-            <div className="flex gap-4 py-5"><CalendarDays className="mt-1 size-5 shrink-0 text-terracotta" /><div><dt className="eyebrow text-forest">Date · To be confirmed</dt><dd className="mt-2 text-lg font-medium">December 2026</dd><dd className="mt-1 text-sm leading-relaxed text-ink-soft">Tell us: Dec 5–6, Dec 12–13, Dec 19–20, or any weekend.</dd></div></div>
+            <div className="flex gap-4 py-5"><CalendarDays className="mt-1 size-5 shrink-0 text-terracotta" /><div><dt className="eyebrow text-forest">Date · To be confirmed</dt><dd className="mt-2 text-lg font-medium">Spring 2027</dd><dd className="mt-1 text-sm leading-relaxed text-ink-soft">Tell us: Apr 10–11, Apr 17–18, Apr 24–25, or any weekend.</dd></div></div>
             <div className="flex gap-4 py-5"><MapPin className="mt-1 size-5 shrink-0 text-terracotta" /><div><dt className="eyebrow text-forest">Location</dt><dd className="mt-2 text-lg font-medium">Takoma community</dd><dd className="mt-1 text-sm text-ink-soft">Meeting point and start time to be announced.</dd></div></div>
-            <div className="flex gap-4 py-5"><RouteIcon className="mt-1 size-5 shrink-0 text-terracotta" /><div><dt className="eyebrow text-forest">Route</dt><dd className="mt-2 text-lg font-medium">5K · 6 laps inside Takoma-Piney Branch Local Park</dd><dd className="mt-1 text-sm leading-relaxed text-ink-soft">Draft course below. Final route depends on park approval.</dd></div></div>
+            <div className="flex gap-4 py-5"><RouteIcon className="mt-1 size-5 shrink-0 text-terracotta" /><div><dt className="eyebrow text-forest">Route</dt><dd className="mt-2 text-lg font-medium">5K · 6 laps inside Takoma-Piney Branch Local Park</dd><dd className="mt-1 text-sm leading-relaxed text-ink-soft">Draft course below. Final route depends on Montgomery Parks permits.</dd></div></div>
           </dl>
         </div>
       </section>
@@ -184,7 +185,7 @@ function SeriesPage() {
               <p>The GRYT 5K Series started with an album. Heno. and Oddisee made "From Takoma With Love" about Takoma, and we built a 5K around it so people could move through the place the music is about, together.</p>
               <p>Run #01 happened on Sunday, August 2, 2026 at Takoma-Piney Branch Local Park in Takoma Park, Maryland. 248 people signed up and 98 finished. Check-in opened at the covered picnic shelter, which doubled as HQ for water and first aid, and the day wound down with a picnic in the park.</p>
               <p>It is not a race with splits and podiums. It is a hang with a 5K in the middle. Free for runners, built with local partners. For Run #01 that meant smartwater as hydration partner and Montgomery Parks (M-NCPPC) as parks partner.</p>
-              <p>Run #02 comes back to the same park in December 2026, with a draft route of 6 laps inside the park. Run #03 is next after that. Want one in your city? <Link to="/artists" className="text-forest underline decoration-terracotta underline-offset-4">Artists can pitch a run</Link>.</p>
+              <p>Run #02 comes back to the same park in Spring 2027, with a draft route of 6 laps inside the park. Run #03 is next after that. Want one in your city? <Link to="/artists" className="text-forest underline decoration-terracotta underline-offset-4">Artists can pitch a run</Link>.</p>
             </div>
           </div>
           <div>

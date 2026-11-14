@@ -1,4 +1,5 @@
 # 5K Series
+- [ ] Update Run #02 across pages, date voting, email and partner answers to tentative Spring 2027; verify new weekend validation and signup.
 - [x] Add an artist city pitch form and replace email/Instagram pitch destinations; verify validation, phone/desktop confirmation, stored submission and owner email, and remove the test entry by ID.
 - [x] Apply the seven October 22 site-audit fixes: metadata, artist date note, press page, pitch/contact links, Shake & Ship, legal/404 titles, recap share image.
 - [x] Verify all audit page source, phone/desktop layout, ten press destinations, pitch link, recap image dimensions/size, and existing tests. Publishing requested; live deployment awaits confirmation.

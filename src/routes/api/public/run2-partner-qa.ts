@@ -4,8 +4,8 @@ import { z } from 'zod'
 // Grounding facts for the sponsorship assistant. Only state what is listed here.
 const PARTNERSHIP_DETAILS = `
 EVENT: Run #02 — the follow-up to "Run Takoma With Love", a free community 5K presented by GRYT Club (gryt run club) in Takoma Park, MD.
-DATE: Early December 2026. Runners are voting between Dec 5–6, Dec 12–13 and Dec 19–20. Final date announced to the list.
-FORMAT: Free to enter, community-first, about 100 bibs. Sunday-morning 5K through Takoma, then a finish-line hang.
+DATE: Targeting Spring 2027. Dates and route are tentative pending Montgomery Parks permits. Signup is a free interest list, not confirmed race registration. Runners are voting between April 10–11, April 17–18 and April 24–25, 2027. Final date announced to the list.
+FORMAT: Free to enter, community-first, about 100 bibs. Draft 5K of six laps inside Takoma-Piney Branch Local Park, pending park approval, then a finish-line hang.
 RUN #01 RESULTS: 248 signups, 98 finishers, one community. Recap video, 55+ event photos, finisher medals, BIB packets.
 RUN #01 PARTNERS: Glacéau smartwater (hydration partner) and Montgomery Parks / M-NCPPC (parks partner).
 COMMUNITY CHANNELS: Instagram @grytrunclub, Strava club (strava.com/clubs/1708552), email list for Run #02.

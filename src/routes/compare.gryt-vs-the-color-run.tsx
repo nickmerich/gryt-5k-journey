@@ -56,7 +56,7 @@ function Page() {
       ]}
       eyebrow="Compare · Fun 5Ks"
       title="GRYT vs The Color Run"
-      updated="October 2026"
+      updated="November 2026"
       intro={
         <p>
           <strong className="text-ink">Short answer:</strong> The Color Run is a ticketed, untimed 5K where you get covered
@@ -111,7 +111,7 @@ function Page() {
 
       <Section id="next" title="Get on the list">
         <p>
-          Run #02 returns to Takoma Park in December 2026, with the date and route still being confirmed.{" "}
+          Run #02 targets Spring 2027 in Takoma Park, with dates and route tentative pending Montgomery Parks permits. Signup is a free interest list, not confirmed race registration.{" "}
           <In to="/5k-series">See the 5K Series</In> or read our{" "}
           <In to="/guides/social-5k-runs">guide to social 5Ks where walkers are welcome</In>.
         </p>

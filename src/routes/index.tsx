@@ -83,19 +83,19 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "248 signups, 98 finishers, one community. Relive Run Takoma With Love and get on the list for Run #02. Runners and brands welcome.",
+          "248 signups, 98 finishers, one community. Relive Run Takoma With Love and join the free Run #02 interest list for Spring 2027. Dates and route pending Montgomery Parks permits.",
       },
       { property: "og:title", content: "Run Takoma With Love Recap & Run #02 · GRYT" },
       { name: "twitter:title", content: "Run Takoma With Love Recap & Run #02 · GRYT" },
       {
         property: "og:description",
         content:
-          "248 signups, 98 finishers, one community. Relive Run Takoma With Love and get on the list for Run #02. Runners and brands welcome.",
+          "248 signups, 98 finishers, one community. Relive Run Takoma With Love and join the free Run #02 interest list for Spring 2027. Dates and route pending Montgomery Parks permits.",
       },
       {
         name: "twitter:description",
         content:
-          "248 signups, 98 finishers, one community. Relive Run Takoma With Love and get on the list for Run #02. Runners and brands welcome.",
+          "248 signups, 98 finishers, one community. Relive Run Takoma With Love and join the free Run #02 interest list for Spring 2027. Dates and route pending Montgomery Parks permits.",
       },
       { property: "og:type", content: "website" },
       ogUrl("/"),
@@ -965,7 +965,7 @@ function RunTakomaOnePager() {
         </div>
         <div className="relative mt-6 ink-card p-5 text-center sm:mt-8 sm:p-7">
           <span className="absolute -top-3 left-1/2 -translate-x-1/2 -rotate-2 bg-terracotta px-3 py-1 eyebrow text-[color:var(--color-terracotta-ink)]">
-            Run #02 · Dec 2026
+            Run #02 · Spring 2027
           </span>
           <p className="mt-2 display-tight text-3xl leading-none text-forest">YOUR BRAND HERE?</p>
           <p className="mx-auto mt-2 max-w-md text-sm text-ink-soft sm:text-base">Fuel the community at the start line for Run #02.</p>
@@ -1648,7 +1648,7 @@ function RunTakomaOnePager() {
       <section aria-labelledby="closing-title" className="relative z-10 isolate overflow-hidden border-t border-hairline bg-paper-warm">
         <TakomaStreetGrid />
         <div className="relative mx-auto max-w-5xl px-6 py-16 sm:py-24">
-          <p className="eyebrow text-terracotta">Run #02 · Early December 2026</p>
+          <p className="eyebrow text-terracotta">Run #02 · Spring 2027</p>
           <h2 id="closing-title" className="display-tight mt-3 text-5xl sm:text-7xl">
             Do hard things <span className="brush-script text-terracotta normal-case">together</span>
           </h2>
@@ -1658,7 +1658,7 @@ function RunTakomaOnePager() {
               <p className="eyebrow text-ink-soft">01 · The opportunity</p>
               <h3 className="display-tight mt-2 text-3xl">100 bibs. One neighborhood.</h3>
               <p className="mt-3 text-ink-soft leading-relaxed">
-                Run #02 is coming to Takoma Park this December. Free for runners, built with local partners. Grab a spot on the list or bring your brand to the start line.
+                Run #02 targets Spring 2027 in Takoma Park. Free for runners, built with local partners. Dates and route are tentative pending Montgomery Parks permits. Join the interest list, not confirmed race registration, or bring your brand to the start line.
               </p>
             </div>
             <div>

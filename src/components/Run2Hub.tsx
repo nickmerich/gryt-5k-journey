@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { RUN2_WEEKENDS as WEEKENDS, run2WeekendLabel } from "@/lib/run2-schedule";
 
 type Track = "runner" | "brand";
 
@@ -7,12 +8,6 @@ const PACES = [
   { v: "casual", l: "Easy and social" },
   { v: "regular", l: "Regular runner" },
   { v: "fast", l: "Chasing a time" },
-];
-const WEEKENDS = [
-  { v: "dec-1", l: "Dec 5–6" },
-  { v: "dec-2", l: "Dec 12–13" },
-  { v: "dec-3", l: "Dec 19–20" },
-  { v: "any", l: "Any weekend works" },
 ];
 const CATEGORIES = [
   { v: "apparel", l: "Footwear & apparel" },
@@ -28,7 +23,7 @@ const input =
 export function Run2Hub() {
   const [track, setTrack] = useState<Track>("runner");
   const [f, setF] = useState<Record<string, string>>({ pace: "casual", category: "apparel" });
-  const weekendLabel = (v?: string) => { const w = WEEKENDS.find((x) => x.v === v); return w ? w.l : ""; };
+  const weekendLabel = run2WeekendLabel;
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [err, setErr] = useState("");
 
@@ -102,13 +97,13 @@ export function Run2Hub() {
   return (
     <section id="run2" className="relative z-10 mx-auto max-w-5xl px-5 py-14 sm:px-6 sm:py-20 scroll-mt-4">
       <div className="text-center">
-        <p className="eyebrow text-terracotta">Run #02 · Early December 2026</p>
+        <p className="eyebrow text-terracotta">Run #02 · Spring 2027</p>
         <h2 className="mt-3 display-tight text-4xl sm:text-6xl leading-[0.9]">
           <span className="text-forest">Run Takoma again </span>
-          <span className="brush-script text-terracotta">in December</span>
+          <span className="brush-script text-terracotta">in Spring 2027</span>
         </h2>
         <p className="mx-auto mt-3 max-w-xl text-ink-soft">
-          248 people signed up for the first one and 98 finished. Run #02 is free, and the 100 bibs go to this list first. Pick your weekend and we'll send the date and route as soon as they're locked.
+          248 people signed up for the first one and 98 finished. Run #02 targets Spring 2027. Join the free interest list for first word on the 100 bibs. Dates and route are tentative pending Montgomery Parks permits. This is not confirmed race registration.
         </p>
       </div>
 
@@ -135,7 +130,7 @@ export function Run2Hub() {
             <p className="display-tight text-4xl text-terracotta">YOU'RE IN{f.name ? `, ${f.name.trim().split(" ")[0].toUpperCase()}` : ""}.</p>
             <p className="mt-3 text-ink-soft">
               {track === "runner"
-                ? "You're on the list. We'll email you first when bibs open for Run #02. Know someone who'd be down? Send them grytrun.com."
+                ? "You're on the free Spring 2027 interest list, not a confirmed race registration. Dates and route are pending Montgomery Parks permits. We'll email you when bibs open. Bring a friend."
                 : "Thanks. The GRYT crew will reach out about partnering on Run #02."}
             </p>
             <dl className="mx-auto mt-6 max-w-sm border-2 border-dashed border-ink bg-paper p-4 text-left text-sm">
@@ -182,7 +177,7 @@ export function Run2Hub() {
             {track === "runner" && (
               <fieldset>
                 <legend className="eyebrow text-forest">Which weekend works for you?</legend>
-                <p className="mt-1 text-xs text-ink-soft">We'll pick the date most people can make.</p>
+                <p className="mt-1 text-xs text-ink-soft">Tentative April 2027 options. Final date depends on Montgomery Parks permits.</p>
                 <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4">
                   {WEEKENDS.map((w) => (
                     <label key={w.v} className={`cursor-pointer border-2 border-ink px-3 py-3 text-center transition-colors ${f.weekend === w.v ? "bg-forest text-[color:var(--color-forest-ink)]" : "bg-paper text-forest"}`}>
@@ -246,7 +241,7 @@ export function Run2Hub() {
   );
 }
 
-const SHARE_TEXT = "I'm on the list for GRYT Run #02 in early December. Run it with me.";
+const SHARE_TEXT = "I'm on the list for GRYT Run #02 in Spring 2027. Run it with me.";
 
 function ShareWithFriend({ code }: { code?: string }) {
   const [copied, setCopied] = useState(false);

@@ -41,7 +41,7 @@ export const Route = createFileRoute("/guides/social-5k-runs")({
         url: absUrl(PATH),
         mainEntityOfPage: absUrl(PATH),
         datePublished: "2026-10-29",
-        dateModified: "2026-10-29",
+        dateModified: "2026-11-14",
         author: { "@id": ORG_ID, "@type": "Organization", name: "GRYT Club" },
         publisher: { "@id": ORG_ID, "@type": "Organization", name: "GRYT Club" },
         image: "https://grytrun.com/og/grytrun-recap-1200x630.jpg",
@@ -85,7 +85,7 @@ function Page() {
       ]}
       eyebrow="Guide · For people who aren't really runners"
       title="Social 5Ks where walkers are welcome"
-      updated="October 2026"
+      updated="November 2026"
       intro={
         <>
           <p>
@@ -211,8 +211,7 @@ function Page() {
           </li>
         </ol>
         <p>
-          If you are near Takoma Park, Maryland, GRYT's Run #02 is coming back in December 2026. The date and route are
-          still being confirmed. <a href="/#run2" className="text-forest underline decoration-terracotta underline-offset-4">Join the free list</a> and
+          If you are near Takoma Park, Maryland, GRYT's Run #02 targets Spring 2027. Dates and route are tentative pending Montgomery Parks permits. Signup is a free interest list, not confirmed race registration. <a href="/#run2" className="text-forest underline decoration-terracotta underline-offset-4">Join the free list</a> and
           we will tell you first. If you make music about a place, you can <In to="/artists">bring an artist-led 5K to your city</In>.
         </p>
       </Section>
